@@ -1,0 +1,14 @@
+[
+  {
+    "id": "1",
+    "title": "Buy groceries",
+    "completed": false,
+    "createdAt": 1700000000000
+  },
+  {
+    "id": "2",
+    "title": "Write documentation",
+    "completed": true,
+    "createdAt": 1700000001000
+  }
+]
